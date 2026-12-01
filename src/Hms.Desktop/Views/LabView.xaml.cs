@@ -1,0 +1,2 @@
+using System.Windows.Controls; using Hms.Desktop.ViewModels;
+namespace Hms.Desktop.Views; public partial class LabView : UserControl { public LabView(LabViewModel vm) { InitializeComponent(); DataContext=vm; } }

@@ -1,0 +1,2 @@
+using System.Windows.Controls; using Hms.Desktop.ViewModels;
+namespace Hms.Desktop.Views; public partial class IntegrationView : UserControl { public IntegrationView(IntegrationViewModel vm) { InitializeComponent(); DataContext=vm; } }
